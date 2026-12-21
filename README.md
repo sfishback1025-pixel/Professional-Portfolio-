@@ -52,6 +52,8 @@ I believe in adapting to individual learning needs, establishing trust with stud
 - Differentiate instructional materials to meet individual student needs.
 - Coordinate guest speaker experiences with industry professionals.
 
+---
+
 ### Stemtree of San Mateo
 **Communications Lead**
 
@@ -62,6 +64,8 @@ I believe in adapting to individual learning needs, establishing trust with stud
 - Collaborate on branding, promotional initiatives, and community outreach.
 - Build meaningful relationships with families and the wider community.
 
+---
+
 ### KinderCare Learning Companies
 **After School Instructor**
 
@@ -71,6 +75,8 @@ I believe in adapting to individual learning needs, establishing trust with stud
 - Foster a supportive and inclusive classroom environment for 24 transitional kindergarten students.
 - Collaborate with educators and maintain consistent communication with families.
 
+---
+
 ### Esther B. Clark School – Children's Health Council
 **Classroom Instructional Assistant**
 
@@ -79,6 +85,8 @@ I believe in adapting to individual learning needs, establishing trust with stud
 - Design and lead elective courses that encourage creativity and collaboration.
 - Collaborate with educators on curriculum development and instructional design.
 - Deliver individualized English Language Arts instruction and support.
+
+---
 
 ### Apple Inc.
 **Sales Specialist**
