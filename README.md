@@ -27,11 +27,9 @@ I live and breathe creativity, embracing it not simply as a professional skill b
 ### Building Meaningful Relationships
 
 I believe in adapting to individual learning needs, establishing trust with students, their families, and caregivers, and cultivating inclusive learning environments where every student has the opportunity to succeed.
-
 ### Educational Philosophy
 
-> *Innovation begins with the willingness to ask questions, think differently, embrace imperfections, and never lose sight of the human experience.*
-
+> *An educator sets the tone for the classroom. How you show up for your students each day influences how they, in turn, show up for you. Whether or not they arrive ready to learn, it is our responsibility as educators to create an environment where students feel supported, valued, and inspired to learn.*
 ---
 
 ## Education & Academic Background
