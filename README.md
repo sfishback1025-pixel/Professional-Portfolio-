@@ -41,5 +41,51 @@ I believe in adapting to individual learning needs, establishing trust with stud
 - Bachelor of Arts in Early Childhood Education
 - Bachelor of Arts in Communications and Media Studies
 - Minor in Art History
+---
+## Professional Experience
+
+### Summit Public Schools
+**Career Development Instructor – Expeditions**
+
+- Develop and facilitate career exploration and professional development curriculum.
+- Integrate AI literacy, emerging technologies, and portfolio-based learning.
+- Differentiate instructional materials to meet individual student needs.
+- Coordinate guest speaker experiences with industry professionals.
+
+### Stemtree of San Mateo
+**Communications Lead**
+
+*June 2026 – Present | San Mateo, CA*
+
+- Plan and coordinate community events from concept to execution.
+- Design visual content, marketing materials, and social media campaigns.
+- Collaborate on branding, promotional initiatives, and community outreach.
+- Build meaningful relationships with families and the wider community.
+
+### KinderCare Learning Companies
+**After School Instructor**
+
+*August 2024 – May 2025 | Atherton, CA*
+
+- Design engaging, hands-on, developmentally appropriate learning activities.
+- Foster a supportive and inclusive classroom environment for 24 transitional kindergarten students.
+- Collaborate with educators and maintain consistent communication with families.
+
+### Esther B. Clark School – Children's Health Council
+**Classroom Instructional Assistant**
+
+*August 2023 – February 2024 | Palo Alto, CA*
+
+- Design and lead elective courses that encourage creativity and collaboration.
+- Collaborate with educators on curriculum development and instructional design.
+- Deliver individualized English Language Arts instruction and support.
+
+### Apple Inc.
+**Sales Specialist**
+
+*July 2021 – June 2022 | Palo Alto, CA*
+
+- Provide personalized technology solutions through clear, patient communication.
+- Consistently exceed sales targets within a collaborative, fast-paced environment.
 
 ---
