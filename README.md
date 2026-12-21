@@ -25,3 +25,13 @@ Equally important to me is building meaningful relationships with students, thei
 ### Educational Philosophy
 
 As a lifelong learner, I believe that innovation begins with the willingness to ask questions, think differently, embrace imperfections, and never lose sight of the human experience.
+
+## Education & Academic Background
+
+### University of San Francisco
+- Master of Arts in Educational Technology
+
+### Sonoma State University
+- Bachelor of Arts in Early Childhood Education
+- Bachelor of Arts in Communications and Media Studies
+- Minor in Art History
